@@ -44,8 +44,6 @@
     python tests/verify-install.py
     python tools/release.py
 
-หากมี releases/archive/0.27/Workdesk-0.27-Setup.msi การทดสอบติดตั้งจะจำลองการอัปเกรดด้วย ใช้รหัสผลิตภัณฑ์และตำแหน่งชั่วคราวแยกจากแอปจริง
-
-สำหรับ GitHub ให้นำซอร์สจาก Workdesk-0.28-Source.zip ขึ้น repository หรือใช้ไฟล์ที่ตรวจแล้วใน Git ส่วน MSI, Pilot ZIP, Source ZIP และ SHA256SUMS.txt ให้แนบใน Releases ของแท็ก v0.28.0 ตรวจค่าไฟล์ด้วย Get-FileHash ใน PowerShell ก่อนแจก
+ก่อนติดตั้งสามารถตรวจสอบความถูกต้องของไฟล์ดาวน์โหลดได้ด้วย `Get-FileHash` ใน PowerShell เทียบกับ `SHA256SUMS.txt` ในหน้า Releases
 
 For study and personal use. Contact teerapatch@outlook.com
