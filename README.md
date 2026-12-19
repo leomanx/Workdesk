@@ -62,4 +62,14 @@
 
 ก่อนติดตั้งสามารถตรวจสอบความถูกต้องของไฟล์ดาวน์โหลดได้ด้วย `Get-FileHash` ใน PowerShell เทียบกับ `SHA256SUMS.txt` ในหน้า Releases
 
+## แนวทางนำไปใช้และต่อยอด
+
+Workdesk `0.28` ออกแบบเป็น **Local-first workspace** สำหรับคนคุมงานออกแบบ/สถาปัตย์/BIM ใช้จัดระบบส่วนตัวและติดตามงานหลายโครงการก่อนต่อยอดตามหน้างานจริง แนะนำให้เริ่มใช้งานจริง 2–3 สัปดาห์ แล้วเลือกต่อยอดเฉพาะจุดที่เกิดการกรอกซ้ำบ่อยที่สุด:
+
+- **เชื่อมกับ Microsoft Teams / Planner:**
+  - *Basic Plan:* ส่งออก/นำเข้า CSV–Excel, ใช้ Power Automate ผ่าน OneDrive/SharePoint (แนะนำที่สุด ไม่ต้องตั้ง Server), หรือต่อ Microsoft Graph API (`/planner/tasks`)
+  - *Premium Plan (Project for the web):* เชื่อมผ่าน Dataverse API หรือ Power Automate (Dataverse connector)
+- **ใช้งานร่วมกันหลายคนในทีม:** แยกชั้นเก็บข้อมูลออกจากหน้าจอ เปลี่ยนการอ้างอิงการ์ดเป็น ID ถาวร แล้วเพิ่ม API + ฐานข้อมูลกลาง (เช่น SQLite/PostgreSQL) พร้อมสิทธิ์อ่าน/แก้ไข
+- **สถิติเวลาทำงาน (Time Tracking):** ต่อยอดจาก `Time log` (`Hours / Days`) และ `Daily capacity` เพื่อเก็บค่า Estimate เทียบกับ Actual และค่าเฉลี่ยจริงของแต่ละประเภทงาน
+
 For study and personal use. Contact teerapatch@outlook.com
