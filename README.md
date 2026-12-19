@@ -2,6 +2,22 @@
 
 จัดงานส่วนตัวและติดตามหลายโครงการในที่เดียว ตั้งแต่ Inbox, Tasks, Gantt และ Calendar ไปจนถึง Weekly Review
 
+![Workdesk Command Center](docs/screenshots/overview.png)
+
+## ภาพรวมหน้าจอหลัก
+
+| Tasks (Kanban & Labels) | All Projects (Cross-project Board) |
+| :---: | :---: |
+| ![Tasks Kanban](docs/screenshots/single3.png) | ![All Projects Board](docs/screenshots/board3.png) |
+
+| Project & Time (Gantt) | Analytics (Workload & Slippage) |
+| :---: | :---: |
+| ![Gantt Chart](docs/screenshots/gantt3.png) | ![Analytics](docs/screenshots/analytics.png) |
+
+| Appearance & Settings |
+| :---: |
+| ![Settings](docs/screenshots/appearance.png) |
+
 ## เริ่มใช้งาน
 
 ดาวน์โหลดจาก GitHub Releases เลือกเพียงแบบเดียว
