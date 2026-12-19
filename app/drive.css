@@ -1,0 +1,74 @@
+.ico{vertical-align:-2.5px;margin-right:5px;flex:none;opacity:.88}
+.folderBtn .ico,.templateItem .ico{color:#3b76e5}
+body.darkUI .folderBtn .ico,body.darkUI .templateItem .ico{color:#7cb3ff}
+body.darkUI button.folderBtn.chosen .ico{color:#ffffff}
+.driveHead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.driveBanner{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;margin-bottom:16px}
+.driveStatus{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.cloudBadge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;font-size:12px;font-weight:600;background:#e8f0fe;color:#1a4db3;border:1px solid #bfd4fb;text-decoration:none}
+.cloudBadge.ok{background:#e3f7ef;color:#0b6e4f;border-color:#a7e3cb}
+.cloudBadge.warn{background:#fff3db;color:#8a5307;border-color:#f2d194}
+.driveGrid{display:grid;grid-template-columns:minmax(260px,32%) 1fr;gap:16px;align-items:start}
+.folderBtn{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;padding:11px 12px;margin:6px 0;border-radius:10px;border:1px solid #dce4f0;background:#f8fafd}
+.folderBtn:hover{border-color:#508afa;background:#eef4ff}
+.folderBtn.chosen{background:#e6f0ff;border-color:#3b76e5;box-shadow:inset 3px 0 #2563eb}
+.folderBtn b{display:block;font-size:13.5px}
+.folderBtn small{display:block;font-size:11px;letter-spacing:0;text-transform:none;color:#5c6f8c}
+.folderCount{font:600 11px Consolas,monospace;padding:2px 7px;border-radius:99px;background:#e3eaf5;color:#2c466f;flex:none}
+.driveDrop{border:2px dashed #8fb0e8;background:#f3f8ff;color:#1d4ed8;border-radius:12px;padding:18px;text-align:center;cursor:pointer;display:block;margin:12px 0;font-weight:600}
+.driveDrop:hover,.driveDrop.over{background:#e5f0ff;border-color:#2563eb}
+.fileRow{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 8px;border-top:1px solid #e9eef6}
+.extBadge{font:700 11px/1 Consolas,monospace;padding:7px 4px;border-radius:7px;text-align:center;background:#e6eefb;color:#1f4da8;border:1px solid #c7d9f8;overflow:hidden;text-overflow:ellipsis}
+.extBadge.bim{background:#ede7fb;color:#5b2dab;border-color:#d3c2f7}
+.extBadge.img{background:#e3f6f0;color:#0b6b53;border-color:#b2e5d4}
+.extBadge.xls{background:#e5f5e8;color:#186a2c;border-color:#b7e2bf}
+.extBadge.pdf{background:#fdeaea;color:#a62626;border-color:#f5c0c0}
+.templateList{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:10px 0}
+.templateItem{padding:8px 10px;border:1px solid #dce4f0;border-radius:8px;background:#f8fafd;font-size:12.5px}
+.templateItem b{display:block;font-family:Consolas,monospace;font-size:12px;color:#1e4aa8}
+.driveRefRow{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;border:1px solid #d9e3f2;border-radius:8px;margin-top:6px;background:#f7faff;font-size:13px}
+@media(max-width:900px){.driveBanner,.driveGrid{grid-template-columns:1fr}}
+
+@media screen{
+body.darkUI .cloudBadge{background:#1b3159;color:#dbeafe;border-color:#3b67b5}
+body.darkUI .cloudBadge.ok{background:#12382f;color:#86efac;border-color:#246b57}
+body.darkUI .cloudBadge.warn{background:#422e11;color:#fde68a;border-color:#7c571d}
+body.darkUI button.folderBtn{background:#21252e!important;color:#e6ecf5!important;border-color:#353c4a!important}
+body.darkUI button.folderBtn:hover{background:#2b313e!important;border-color:#5b8def!important;color:#ffffff!important}
+body.darkUI button.folderBtn.chosen{background:#1c3259!important;color:#ffffff!important;border-color:#528bff!important;box-shadow:inset 3px 0 #60a5fa}
+body.darkUI button.folderBtn small{color:#b6c2d4!important}
+body.darkUI button.folderBtn.chosen :is(b,small){color:#eaf2ff!important}
+body.darkUI .folderCount{background:#303746;color:#e2e8f0}
+body.darkUI button.folderBtn.chosen .folderCount{background:#2563eb;color:#ffffff}
+body.darkUI .driveDrop{background:#162033;border-color:#4568a6;color:#93c5fd}
+body.darkUI .driveDrop:hover,body.darkUI .driveDrop.over{background:#1c2b46;border-color:#60a5fa;color:#ffffff}
+body.darkUI .fileRow{border-color:#2e3440}
+body.darkUI .extBadge{background:#1d2f52;color:#bfdbfe;border-color:#385994}
+body.darkUI .extBadge.bim{background:#2d204a;color:#ddd6fe;border-color:#563d8c}
+body.darkUI .extBadge.img{background:#133930;color:#99f6e4;border-color:#256b5a}
+body.darkUI .extBadge.xls{background:#153820;color:#bbf7d0;border-color:#28683b}
+body.darkUI .extBadge.pdf{background:#421c20;color:#fecaca;border-color:#7d333b}
+body.darkUI .templateItem,.darkUI .driveRefRow{background:#171a21;border-color:#323846;color:#e2e8f0}
+body.darkUI .templateItem b{color:#8ab4f8}
+}
+.driveHome{display:grid;gap:14px;max-width:1120px}
+.driveHome>.box,.driveTiles>.box{margin:0;padding:20px}
+.driveTiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.driveHome h3,.drivePath{display:flex;align-items:center;gap:9px}
+.driveHome h3{margin:0}
+.driveHome .ico{flex:none}
+.driveTile h3 .ico{color:#548be6;width:20px;height:20px}
+.driveHome p{margin:7px 0 15px}
+.driveMain h2{margin:6px 0;overflow-wrap:anywhere}
+.driveMain p{margin-bottom:0}
+.driveMain small{font-weight:600;letter-spacing:.04em}
+.drivePath{border-top:1px solid #8495ac42;padding-top:12px;margin-top:15px;overflow-wrap:anywhere;font-size:13px}
+.driveCount{margin-left:auto;padding:1px 9px;background:#829ace25;border-radius:12px;font-size:13px}
+.driveHome>.driveFold{padding:15px 20px}
+.driveFold>summary{cursor:pointer;font-weight:600}
+.driveFold[open]>summary{margin-bottom:15px}
+.driveTile{display:flex;flex-direction:column}
+.driveTile>.tools{margin-top:auto}
+.driveHome [role=alert]{color:#bf492d}
+.darkUI .driveHome [role=alert]{color:#ffa58d}
+@media(max-width:760px){.driveTiles{grid-template-columns:1fr}.driveMain>.flex{flex-wrap:wrap;gap:14px}}

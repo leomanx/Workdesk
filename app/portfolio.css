@@ -1,0 +1,91 @@
+.scopeLine{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 16px}
+.scopeLine label{display:flex;align-items:center;gap:10px;max-width:100%}
+.scopeLine select{max-width:min(65vw,410px);width:auto}
+.scopeLine a{margin-left:auto}
+.portfolioCapture select,.portfolioCapture input{width:auto;max-width:100%}
+main button.active{background:#183867;color:white;border-color:#183867;font-weight:600}
+#nav button.currentProject{background:#213554;color:#ffffff}
+
+@media screen{
+body.darkUI #nav{background:#13161c;border-right:1px solid #2b303c;color:#d6dde8}
+body.darkUI #nav strong{color:#ffffff}
+body.darkUI #nav strong span{color:#93a8c9}
+body.darkUI #nav button{background:#1b1f28;color:#cbd5e1;border:1px solid transparent}
+body.darkUI #nav button:hover{background:#282f3d;color:#ffffff;border-color:#3f4a5e}
+body.darkUI #nav button.active{background:#2563eb!important;color:#ffffff!important;font-weight:600;border-color:#60a5fa!important;box-shadow:inset 3px 0 #bfdbfe,0 2px 10px #1d4ed840}
+body.darkUI #nav button.active :is(svg,span){color:#ffffff!important}
+body.darkUI #nav button.currentProject{background:#1b2c4b;color:#eaf2ff;border-color:#355996}
+body.darkUI #nav .search{background:#0d0f14;color:#dce3ee;border:1px solid #2c3240}
+body.darkUI #nav .search:hover{border-color:#5b8def;color:#ffffff}
+body.darkUI #nav small{color:#8e9bb0;font-weight:700}
+body.darkUI .hero{background:linear-gradient(115deg,#182848,#234075);border:1px solid #355691}
+body.darkUI .hero>svg{opacity:.88;width:54%}
+body.darkUI .hero button{background:#ffffff1f!important;color:#ffffff!important;border-color:#ffffff60!important}
+body.darkUI .hero button:hover{background:#ffffff33!important}
+body.darkUI .box button.row:hover{background:#282d38}
+body.darkUI :is(header,.box,.lane,.weekLayout,.hero) :is(h2,h3,h4){color:#f3f6fb}
+}
+
+#projectPicker[hidden]{display:none}
+.portfolioCapture input{flex:1;min-width:150px}
+.weekLayout summary{cursor:pointer}
+@media screen{
+body.darkUI .reviewGroup,body.darkUI .weekLayout .row{border-color:#313744}
+body.darkUI #storage{color:#6ee7b7}
+body.darkUI .hero{overflow:hidden}
+body.darkUI .hero>svg{max-height:100%}
+}
+#themeToggle{display:inline-grid;place-items:center;width:38px;height:38px;flex:none;border-radius:10px;padding:0}
+.darkUI #themeToggle{background:#262a33;color:#fbbf24;border-color:#3d4452}
+#themeToggle:hover{border-color:#649bf2}
+.workKey,.workDates{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.workKey button,.workList h3,.workGantt summary,.dayCount{display:flex;align-items:center;gap:7px}
+.workKey i,.workList i,.workGantt i,.dayCount i{display:inline-block;flex:none;width:9px;height:9px;border-radius:50%;background:var(--project)}
+.workBoard{display:grid;grid-template-columns:repeat(4,minmax(205px,1fr));gap:12px;overflow:auto}
+.workBoard section{background:#e8edf4;padding:10px;border-radius:12px}
+.workBoard section.over{outline:2px dashed #316cda}
+.workBoard .workCard{cursor:grab}
+.workBoard h3{font-size:14px;margin:5px}
+button.workCard{display:grid;gap:5px;text-align:left;width:100%;padding:12px;margin:8px 0;border-left:4px solid var(--project);white-space:normal;overflow-wrap:anywhere}
+.workCard small,.workCalendar small{color:#53647d;font-size:12px}
+.workScroll{overflow:auto;border-radius:12px;background:white}
+.workGantt{min-width:870px}
+.workGantt summary{cursor:pointer;background:#e9eef6;padding:9px 14px;font-weight:600}
+.workGantt .workGRow{display:grid;grid-template-columns:clamp(230px,26%,340px) 1fr;align-items:center;padding:0;width:100%;text-align:left;border:0;border-bottom:1px solid #e6ebf0;border-radius:0;background:transparent;color:inherit}
+.workGRow> :first-child{padding:9px 15px;white-space:normal}
+.workTrack{display:grid;grid-template-columns:repeat(14,1fr);align-items:center;align-self:stretch;background:linear-gradient(90deg,transparent var(--now),#4984ed20 var(--now) calc(var(--now) + 100% / 14),transparent 0),repeating-linear-gradient(90deg,#8793a528 0 1px,transparent 1px calc(100% / 14));text-align:center}
+.workTrack b{border-radius:5px;font-size:11px;margin:2px;background:color-mix(in srgb,var(--project) 72%,black);color:#fff;padding:3px 0}
+.workCalendar{display:grid;grid-template-columns:repeat(7,minmax(124px,1fr));min-width:868px;gap:1px;background:#dce2ea}
+.workCalendar>strong,.workCalendar>section{background:white;padding:6px;min-height:85px}
+.workCalendar>strong{min-height:0;text-align:center}
+.workCalendar .datePick{padding:3px 7px;border:0}
+.workCalendar .workCard{padding:6px;gap:1px;font-size:12px;margin:4px 0}
+.workCalendar .workCard small{font-size:10px}
+.workCalendar .dayCount{width:100%;margin:3px 0;padding:4px 7px;font-size:12px}
+.dayCount b{margin-left:auto}
+.workToday{outline:2px solid #4984ed;outline-offset:-2px}
+.currentDate{background:#2e65cb!important;color:white!important}
+@media screen{
+body.darkUI :is(.workBoard section,.workGantt summary){background:#15181e}
+body.darkUI .workCalendar{background:#2e3440}
+body.darkUI :is(.workScroll,.workCalendar>strong,.workCalendar>section){background:#1b1e24}
+body.darkUI main button.workGRow{background:transparent;border-color:#2d333f;color:#eef2f7}
+body.darkUI main button.workGRow:hover{background:#272d38;color:#ffffff}
+body.darkUI main button.workCard{background:#232832;color:#f5f7fb;border-color:#38404f;border-left:4px solid var(--project)}
+body.darkUI main .workCard small{color:#c5cfdf}
+body.darkUI main .lane button.ticket,body.darkUI main .calTask,body.darkUI main .gLabels .gTask{background:#22262f!important;color:#f5f7fb!important;border-color:#38404f}
+body.darkUI main :is(.ticket,.calTask,.gTask):hover,body.darkUI main button.workCard:hover{background:#2e3543!important;color:#fff!important;border-color:#5b8def}
+body.darkUI main :is(.ticket,.calTask,.gTask) b{color:#ffffff}
+body.darkUI :is(main,dialog) .chip{background:color-mix(in srgb,var(--tone,#657390) 26%,#1a1e26)!important;color:color-mix(in srgb,var(--tone,#657390) 25%,#ffffff)!important}
+body.darkUI :is(main,dialog) :is(.tag,.chip) :is(b,small,span){color:inherit}
+body.darkUI main .calTask{border-left-color:var(--tone)}
+}
+.weekStack{background:color-mix(in srgb,var(--project) 10%,transparent);border-left:3px solid var(--project);padding:7px 5px;margin-top:5px;border-radius:5px}
+.weekStack summary{font-size:12px;cursor:pointer;font-weight:600}
+.workCalendar>strong{margin:0;width:100%}
+.workCalendar small{letter-spacing:0;text-transform:none}
+@media screen{
+body.darkUI main .lane .flex small,body.darkUI main .ticket small{background:#313744!important;color:#f1f5f9!important;padding:1px 6px;border-radius:5px}
+body.darkUI main .ticket footer{border-color:#363d4a;color:#c0cad9}
+body.darkUI main .gLabels button.gTask :is(small,span),body.darkUI main .calTask :is(small,span){color:#cfd7e6}
+}

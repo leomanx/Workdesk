@@ -1,0 +1,19 @@
+.cardFileNames{display:block;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:12px;color:#456086;margin-block:5px}
+.attached{padding:10px 0;border-bottom:1px solid #8884;overflow-wrap:anywhere}
+.attached>.flex,.filePopup>.flex{flex-wrap:wrap;gap:8px}
+.attached .fileName{display:flex;align-items:center;gap:10px;text-align:left;white-space:normal;overflow-wrap:anywhere;min-width:0;max-width:100%}
+.attached img{width:62px;height:46px;object-fit:cover;border-radius:5px}
+.attached summary{cursor:pointer}
+.attached code,.attached output{display:block;padding-block:8px}
+dialog.filePopup{width:min(980px,94vw);max-width:94vw;max-height:92vh;overflow:auto;overflow-wrap:anywhere}
+.fileStage{overflow:auto;max-height:68vh;background:#f4f6fa;color:#162438;padding:12px;border-radius:10px}
+.fileStage iframe{height:61vh;width:100%;border:none}
+.fileStage img{max-width:100%;max-height:64vh;display:block;margin:auto}
+.fileStage pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.fileStage table{border-collapse:collapse;width:max-content;min-width:100%;font-size:14px}
+.fileStage td{border:1px solid #8895a955;padding:7px 10px;white-space:pre-wrap;max-width:360px}
+.fileStage tr:first-child{background:#819aba30;font-weight:600}
+.previewInfo select{width:auto;max-width:100%}
+.darkUI .fileStage{background:#17181a;color:#eee}
+.darkUI .cardFileNames{color:#d0dcf3}
+.renameAttachment{display:grid;gap:8px;margin:10px 0;padding:12px;border:1px solid #8793a5;border-radius:8px}.renameAttachment input{display:block;width:100%}.renameAttachment [role=alert]:empty{display:none}

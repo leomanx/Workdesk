@@ -1,0 +1,46 @@
+.pulse{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:16px auto 0}
+.pulse button{text-align:left;padding:15px 17px;border-radius:13px;display:flex;flex-direction:column;justify-content:space-between;gap:7px}
+.pulse span{font-weight:500;color:#536885;font-size:13px}
+.pulse b{font-size:26px;color:var(--tone);line-height:1.2}
+.pulse button:hover{border-color:var(--tone)}
+.dashGrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0 16px;align-items:start}
+.dashGrid .box h3,.box .tools,#importResult h3{margin:10px 0}
+.dashGrid .row{padding:12px 2px}
+.dashGrid .row p{font-size:12px}
+.quickGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.quickGrid button{text-align:left;color:#245ab0}
+.demoStrip{padding:10px 0 0;color:#667793}
+a{color:#2257ae}
+.hero h1,#projectPicker{overflow-wrap:anywhere}
+.settingsForm{display:grid;gap:12px;margin:14px 0;max-width:580px}
+.settingsForm input[type=checkbox]{width:auto}
+.settingsForm input{margin-top:4px}
+.weekBars{display:flex;height:196px;align-items:stretch;gap:4px}
+.weekBars button{flex:1;min-width:0;padding:2px;border:none;display:flex;flex-direction:column;align-items:center;justify-content:end;gap:8px;font-size:12px;background:transparent}
+.weekBars i{background:#4177cf;width:68%;border-radius:5px 5px 0 0}
+.stage{font-size:13px;margin-top:13px}
+.box .tabs a{padding:7px 0;margin-right:14px}
+#importResult button{margin:10px 0}
+@media(max-width:900px){.pulse{grid-template-columns:repeat(3,minmax(0,1fr))}.dashGrid{display:block}}
+@media(max-width:600px){.pulse{grid-template-columns:repeat(2,minmax(0,1fr))}.pulse button{padding:12px}.weekBars button{font-size:10px}.box .row{overflow-wrap:anywhere}}
+.reviewGroup{border-bottom:1px solid #e3eaf4;padding:13px 0}
+.reviewGroup summary,.weekLayout summary{cursor:pointer;font-weight:600}
+.captureRow{display:flex;flex-wrap:wrap;gap:6px}
+.captureRow>div{flex:1 1 160px}
+.traceBoard{display:grid;grid-template-columns:repeat(4,minmax(200px,1fr));gap:12px;margin:16px 0;align-items:start;overflow:auto}
+.traceCol{background:#f3f6fb;border:1px solid #dde5f0;border-radius:12px;padding:12px;display:grid;gap:8px}
+.traceCol h3{font-size:13px;margin:0 0 4px;color:#304a73}
+.traceCol button{width:100%;text-align:left;padding:10px;overflow-wrap:anywhere}
+.traceCol button b{display:block;margin-top:3px}
+.traceFocus{background:#eaf2ff;border:2px solid #356bd6;border-radius:10px;padding:12px;overflow-wrap:anywhere}
+.traceFocus b{display:block;font-size:15px;margin:4px 0}
+@media(max-width:1000px){.traceBoard{grid-template-columns:repeat(2,minmax(200px,1fr))}}
+@media(max-width:600px){.traceBoard{grid-template-columns:1fr}}
+body.darkUI .traceCol{background:#1c1e23;border-color:#3a3d45}
+body.darkUI .traceCol h3{color:#c9d7f2}
+body.darkUI .traceFocus{background:#233049;border-color:#5384e0}
+.captureText,.captureDecision blockquote{overflow-wrap:anywhere}
+.captureText small{display:block;margin-top:4px;font-size:12px;letter-spacing:normal;text-transform:none;opacity:.8}
+.captureText s{opacity:.7}
+dialog.captureDecision{width:min(540px,94vw)}
+.captureDecision blockquote{margin:14px 0 22px;padding:10px 14px;border-left:3px solid #5285ec;background:#8296c415}

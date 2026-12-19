@@ -1,0 +1,27 @@
+<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Riverside Office · Weekly replay</title>
+<style>
+body{background:#eff3f9;color:#162942;font:16px/1.6 system-ui;margin:4vh auto;padding:0 4%;max-width:1050px}small{color:#506787}h1,h2,p{margin:.4em 0}nav,.stats{display:flex;gap:6px;margin:20px 0}button,.stats div{flex:1;background:white;border:0;border-radius:10px;padding:12px 0;color:inherit;font:inherit}button{cursor:pointer}button.active{background:#16499c;color:white}.stats div{text-align:center;font-size:14px}.stats b{display:block;font-size:26px}article,aside{background:white;padding:20px;border-radius:14px;margin:12px 0}section{display:grid;grid-template-columns:3fr 2fr;gap:16px}.line{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid #edf1f7}.ok{color:#13755b}.late{color:#b24415}aside{background:#e0ecff}h2{font-size:19px}@media(max-width:700px){section{display:block}body{font-size:14px}.stats div{font-size:12px}}
+</style>
+<small>WORKDESK　 /　 SIM-01　 /　 14–20 DEC 2026</small>
+<h1>Riverside Office · จำลองรอบสอง · v0.19</h1>
+<p>เลือกวันเพื่อดูข้อมูลหลังจบงานแต่ละวัน ภาพย้อนหลังนี้แยกจากโครงการที่ใช้งานอยู่</p>
+<nav></nav><main></main>
+<script>
+const days=/*DATA*/
+const diary=[
+['เปิดสัปดาห์ด้วยแบบชั้น 2','แปลงข้อความเป็น 2 งานต่อกัน เลือกทั้งคู่เป็น Focus และพักคำถาม D12 ไว้ใน Inbox','เลือก Task, Issue หรือ Note จาก Inbox ได้เลย บันทึก Task แล้วอยู่หน้าเดิมเพื่อจัดการข้อความถัดไป'],
+['รอคำตอบจาก Designer','ปิดงานตรวจแบบ เปิด I-01 จากข้อความเดิม แล้วสร้าง T-03 และผูกงานแก้แบบ T-04 ไว้ต่อท้าย','กด Issue จาก Inbox ระบบเติมชื่อและเก็บข้อความออกเมื่อบันทึก ดึงคนและวันเข้า Task ได้ ควรตรวจวันส่งงานอีกครั้ง'],
+['งานแทรก 3 ใบ','ครบกำหนดรวม 4 ใบ ปิดได้ 3 ใบ เหลือตรวจ IFC','My Day พับงานเสร็จ 3 ใบใน Completed today เหลืองานตรวจ IFC ให้ทำวันนี้ พร้อมรายการ Waiting for'],
+['คำตอบ D12 เลื่อน','ปิด IFC ช้าหนึ่งวัน เลื่อน T-03 และ T-04 พร้อมกัน 4 วันผ่าน Gantt','รอบแรกขึ้น 5/5 รอบนี้แยกปิดจริง 5 กับเลื่อนออก 2 ใบ วันตาม Issue ยังคงเป็นวันที่ 17'],
+['ทำงานล่วงหน้า','เตรียมประชุมวันจันทร์เสร็จแล้ว แต่ยังปิดต้นทุนไม่ได้ มีเรื่องวัสดุใหม่ใน Inbox','Completed this week รวมงานเตรียมประชุมจากวันปิดจริง แม้กำหนดส่งอยู่สัปดาห์หน้า'],
+['ตรวจไซต์วันเสาร์','เพิ่มและปิดบันทึกไซต์ ต้นทุนเริ่มเกินกำหนด','รวมงานตรวจไซต์ที่ปิดวันเสาร์เป็นงานที่ 7 ของสัปดาห์ และเห็นงานต้นทุนเกินกำหนดแยกต่างหาก'],
+['ทบทวนวันอาทิตย์','จันทร์ตาม D12 กับ Designer และปิดต้นทุน จากนั้นแก้แบบเมื่อได้คำตอบ ตรวจข้อความเรื่องวัสดุจาก PM','Weekly Review แสดงทั้งงานเลื่อน 2 ใบและเรื่องรอ 1 เรื่อง เลือกงานต้นทุนเข้า Next week focus ได้โดยไม่เปลี่ยน Focus เดิม']]
+const nav=document.querySelector('nav')
+function show(i){
+ const {cards:c,inbox,details:d}=days[i],day=14+i,date='2026-12-'+day,issues=d.coordination.entries
+ const due=c.filter(x=>x.due<='2026-12-20'),done=x=>x.status===3
+ nav.innerHTML=['จ','อ','พ','พฤ','ศ','ส','อา'].map((x,j)=>'<button class="'+(j===i?'active':'')+'" onclick="show('+j+')">'+x+'<br>'+(14+j)+'</button>').join('')
+ document.querySelector('main').innerHTML='<h2>'+diary[i][0]+'</h2>'+diary[i][1]+'<div class="stats">'+[['งานเปิด',c.filter(x=>!done(x)).length],['เกินกำหนด',c.filter(x=>!done(x)&&x.due<date).length],['ปิดสะสม',c.filter(done).length],['เลื่อนข้ามสัปดาห์',c.filter(x=>x.originalDue?.['2026-12-14']&&x.due>'2026-12-20').length]].map(([k,v])=>'<div><b>'+v+'</b>'+k+'</div>').join('')+'</div><section><article><h2>Task · กำหนดส่ง</h2>'+c.map((x,j)=>'<div class="line"><span><small>T-'+String(j+1).padStart(2,'0')+'</small>　'+x.title+'</span><span class="'+(done(x)?'ok':x.due<date?'late':'')+'">'+(done(x)?'✓ ':'')+x.due.slice(-2)+' ธ.ค.</span></div>').join('')+'</article><div><aside><h2>จุดสังเกต</h2>'+diary[i][2]+'</aside><article><h2>Coordination</h2>'+(issues.map(x=>x.id+' · '+x.title+'<br>'+x.owner+' · ตาม '+x.due.slice(-2)+' ธ.ค.').join('')||'—')+'<h2>Inbox</h2>'+(inbox.join(' · ')||'—')+'</article></div></section>'
+}
+show(6)
+</script></html>

@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Workdesk · DC-001</title><link rel="icon" type="image/svg+xml" href="app/workdesk-logo.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#192943;font:14px/1.55 "Segoe UI",Tahoma,sans-serif}button,select{font:inherit;color:inherit;cursor:pointer;background:white;border:1px solid #dae1ec;border-radius:9px;padding:9px 14px}button:hover{border-color:#508afa;box-shadow:0 3px 12px #13357611}aside{position:fixed;inset:0 auto 0 0;width:222px;background:#11213b;color:#c0cce0;padding:28px 16px;display:flex;flex-direction:column;gap:6px}strong{font-size:20px;color:white;display:flex;align-items:center;gap:10px;margin:0 8px 30px}svg{vertical-align:middle}small,.label{font:600 11px/1.6 Consolas,monospace;letter-spacing:1px;text-transform:uppercase;color:#677993}aside small{margin:20px 12px 6px;color:#889bb9}aside button{display:flex;align-items:center;gap:10px;background:none;border:0;padding:12px;text-align:left}aside button:hover,aside .active{background:#263d60;color:white}aside .active{box-shadow:inset 3px 0 #61afff}aside footer{margin-top:auto;padding:15px 10px;border-top:1px solid #ffffff20}main{margin-left:222px}header,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:17px 4%;background:white;border-bottom:1px solid #dfe5ed}article{max-width:1440px;margin:auto;padding:26px 4%}h1,h2,h3,p{margin:0}h1{font-size:29px;letter-spacing:-.7px}h2{font-size:19px;margin:24px 0 12px}p{color:#61728b}.hero{background:linear-gradient(115deg,#153367,#245db2);color:white;position:relative;overflow:hidden;padding:26px 30px;border-radius:16px}.hero p,.hero small{color:#c6deff}.hero>svg{position:absolute;right:0;top:0;height:100%;width:54%;pointer-events:none}.hero>div{position:relative;width:68%}.hero button{margin-top:16px;background:#ffffff15;color:white;border-color:#ffffff55;white-space:nowrap}.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}.card,.box{border:1px solid #dfe5ee;background:white;border-radius:14px;padding:20px;text-align:left;min-width:0}.card{grid-column:span 2;display:flex;flex-direction:column;gap:9px;transition:.18s}.card:nth-child(n+4){grid-column:span 3}.card:hover{transform:translateY(-3px);border-color:var(--c)}.card .flex{width:100%}.icon{background:color-mix(in srgb,var(--c) 10%,white);color:var(--c);padding:9px;border-radius:10px;display:inline-flex}.card small,.tag{color:var(--c)}.card h3{font-size:18px}.mini{width:100%;padding:12px;background:#f5f7fb;border-radius:9px;margin-top:auto;font-size:13px}.track{height:6px;background:#dfe6f1;border-radius:5px;overflow:hidden;margin:8px 0}.track i{display:block;height:100%;background:var(--c);border-radius:5px}.tag{font-size:12px;padding:4px 9px;background:color-mix(in srgb,var(--c) 9%,white);border-radius:6px;display:inline-block}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.flow button{flex:1;text-align:left;min-width:120px}.flow b{display:block}.box{margin-top:14px}.row{display:flex;width:100%;gap:15px;align-items:center;text-align:left;border:0;border-top:1px solid #edf0f6;border-radius:0;padding:15px 5px}.row:hover{background:#f6f9ff}.row div{flex:1}.board{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}.lane{background:#e8edf5;padding:12px;border-radius:12px}.lane button{width:100%;text-align:left;margin-top:10px;padding:14px}.lane b{display:block;margin:8px 0}.primary{color:white;background:#245ed4;border:0}dialog{border:0;border-radius:18px;width:min(500px,94vw);padding:26px;color:inherit}dialog::backdrop{background:#0c1a3366}dialog h2{margin:14px 0}dialog select{width:100%;margin:8px 0 16px}.muted{color:#687b96;font-size:13px}.tabs{margin:18px 0;display:flex;gap:7px;flex-wrap:wrap}.tabs .active{background:#183867;color:white}.gantt{display:grid;grid-template-columns:2fr repeat(5,1fr);gap:6px;align-items:center;margin:12px 0}.gantt i{height:21px;background:#5b91e7;border-radius:6px}.gantt button{text-align:left}.title{margin:15px 0}.arrow{font-size:21px;color:#8395b2}
+@media(max-width:1050px){aside{position:static;width:auto;flex-direction:row;overflow:auto;padding:10px}aside button,strong{white-space:nowrap}aside small,aside footer{display:none}strong{margin:0 12px}main{margin:0}.board{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:740px){.grid,.board{display:block}.card,.lane{width:100%;margin-bottom:12px}.hero>svg{opacity:.2;width:100%}.hero>div{width:100%}.hero{padding:20px}header,.flex{flex-wrap:wrap}h1{font-size:23px}.gantt{font-size:11px}.gantt button{padding:5px}.row{gap:8px}.flow .arrow{display:none}}
+</style>
+<style>
+aside{background:#191b20;width:248px;padding:18px 14px;gap:3px;overflow:auto;color:#e2e5ea}aside strong{margin:0 6px 12px}aside strong span{font:13px Consolas;color:#a8b3c4}aside small{margin:12px 9px 3px;color:#a8b2c2;font:600 10px "Segoe UI";letter-spacing:1.1px}aside button{padding:7px 11px;background:#282b31;border-radius:6px;flex-shrink:0;font-size:13px}aside button svg{width:17px;height:17px}aside .active{background:#080a0e;box-shadow:inset 3px 0 #619aff}aside button:hover{background:#373d49}aside .search{background:#090b0e;color:#c1c8d4;padding:10px}kbd{margin-left:auto;font:11px Consolas}main{margin-left:248px}header{padding:13px 4%}article{padding-top:18px}.hero{padding:18px 24px}.hero h1{font-size:24px}.card{padding:15px;gap:6px}.grid{gap:12px}.flow button{padding:9px}.graph{position:relative;height:430px;max-width:790px;margin:auto}.graph svg{width:100%;height:100%}.graph button{position:absolute;transform:translate(-50%,-50%);width:26%;padding:10px 2px;font-weight:600}.graph button span{display:block;font-size:12px;font-weight:400}.graph .primary{background:#2056c5}.layers div{padding:12px;border-radius:9px;background:#f3f6fb;border-left:4px solid var(--c);margin-top:8px;text-align:center}.layers b{display:block}input{font:inherit;width:100%;padding:11px;border-radius:8px;border:1px solid #c5d0e2}#results{max-height:55vh;overflow:auto}#results button{padding:9px}form.flex input{flex:1;min-width:140px}.compact .row{padding-block:6px}.compact .box{padding:12px}
+@media(max-width:1050px){aside{width:auto;flex-direction:row;align-items:center}aside strong{margin:0 8px}main{margin:0}aside small{display:block;white-space:nowrap;margin:0 6px}}
+@media(max-width:620px){.graph{height:360px}.graph button,.graph button span{font-size:11px}.flow button{min-width:130px}aside{padding:8px}.graph .primary{width:31%}}
+</style>
+<link rel="stylesheet" href="app/cards.css"><link rel="stylesheet" href="app/calendar.css"><link rel="stylesheet" href="app/reschedule.css"><link rel="stylesheet" href="app/coord.css"><aside id="nav"></aside><main><header><b>Workspace　 /　 DC-001</b><div class="flex"><span class="muted"><span id="storage"></span></span><button id="projectPicker" onclick="go(8)">Projects</button><button type="button" id="themeToggle" onclick="toggleTheme()"></button></div></header><article id="view"></article></main><dialog id="detail"></dialog>
+<script>
+const names=['Command Center','Tasks','Project & Time','Coordination','Knowledge','Productivity'],thai=['Workspace overview','Manage tasks','Project planning and scheduling','Project coordination','Knowledge library','Personal development'],colors=['#255ccc','#2864da','#078676','#c46518','#8051be','#bc476d'],paths=['M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z','M3 4h18v16H3z M9 4v16 M15 4v16','M4 3v18h17 M8 7h6 M11 12h9 M7 17h4','M3 20L12 3l9 17z M12 10v4 M12 17v.1','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14','M12 3a9 9 0 1 0 9 9 M12 8a4 4 0 1 0 4 4 M12 12l9-9 M17 3v4h4']
+const icon=i=>`<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="${paths[i]}"/></svg>`
+const uiPaths={trash:'M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7',backup:'M4 15v6h16v-6M12 3v13m-5-5 5 5 5-5',folder:'M3 7V5h6l2 2h10v12H3z',folderOpen:'M3 7V5h6l2 2h10v3 M3 9h18l-2 10H5z',link:'M10 13a5 5 0 0 0 7.1 0l2.8-2.8a5 5 0 0 0-7.1-7.1L11 4.8 M14 11a5 5 0 0 0-7.1 0L4.1 13.8a5 5 0 0 0 7.1 7.1L13 19.2',copy:'M9 9h11v11H9z M5 15H4V4h11v1',sync:'M21 12a9 9 0 0 1-15.4 6.4L3 16 M3 12a9 9 0 0 1 15.4-6.4L21 8 M21 3v5h-5 M3 21v-5h5',chat:'M21 15H7l-4 4V5h18z',lock:'M5 11h14v10H5z M8 11V7a4 4 0 0 1 8 0v4',alert:'M12 9v4m0 4h.01M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z',clock:'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 6v6l4 2'}
+const uiIcon=k=>`<svg class="ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${uiPaths[k]}"/></svg>`
+const art=`<svg viewBox="0 0 480 180" preserveAspectRatio="xMaxYMid slice" fill="none" aria-hidden="true"><defs><linearGradient id="archFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="32%" stop-color="#fff" stop-opacity=".45"/><stop offset="100%" stop-color="#fff" stop-opacity="1"/></linearGradient><mask id="archMask"><rect width="480" height="180" fill="url(#archFade)"/></mask><linearGradient id="planeA" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dbeafe" stop-opacity=".14"/><stop offset="100%" stop-color="#60a5fa" stop-opacity=".02"/></linearGradient><linearGradient id="planeB" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#5eead4" stop-opacity=".13"/><stop offset="100%" stop-color="#93c5fd" stop-opacity=".01"/></linearGradient><pattern id="archGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#bfdbfe" stroke-opacity=".16" stroke-width=".8"/></pattern></defs><g mask="url(#archMask)"><rect width="480" height="180" fill="url(#archGrid)"/><path d="M250 180V54H390V180Z" fill="url(#planeA)" stroke="#dbeafe" stroke-opacity=".28" stroke-width="1"/><path d="M312 180V26H448V180Z" fill="url(#planeB)" stroke="#93c5fd" stroke-opacity=".3" stroke-width="1"/><rect x="196" y="102" width="174" height="78" fill="#ffffff" fill-opacity=".04" stroke="#e0f2fe" stroke-opacity=".24" stroke-width="1"/><path d="M336 26v154m22-154v154m22-154v154m22-154v154m22-154v154" stroke="#bfdbfe" stroke-opacity=".14" stroke-width=".8"/><path d="M168 180A144 144 0 0 1 312 36" stroke="#bae6fd" stroke-opacity=".34" stroke-width="1" stroke-dasharray="3 4"/><path d="M312 180A96 96 0 0 1 408 84" stroke="#5eead4" stroke-opacity=".38" stroke-width="1.1"/><path d="M138 148L396 14M208 180L466 46" stroke="#dbeafe" stroke-opacity=".2" stroke-width=".9"/><path d="M226 102h24m140-48h26m-104-28h-16" stroke="#ffffff" stroke-opacity=".42" stroke-width="1"/><circle cx="312" cy="36" r="2.6" fill="#5eead4" fill-opacity=".85"/><circle cx="250" cy="54" r="2.2" fill="#e0f2fe" fill-opacity=".8"/><circle cx="370" cy="102" r="2" fill="#93c5fd" fill-opacity=".85"/><circle cx="448" cy="26" r="2.2" fill="#ffffff" fill-opacity=".7"/></g></svg>`
+const states=['To do','In progress','Review','Done'],tasks=['Check door clearance D-12','Update BIM Model','Revise drawing A-101','Review drawings','Summarize meeting'],dates=[16,17,18,18,15],initial=[3,1,0,2,3]
+let statusList=initial.slice(),page=0,tab=0
+const done=()=>statusList.filter(s=>s===3).length,bar=n=>`<div class="track"><i style="width:${n}%"></i></div>`,badge=(s,i)=>`<span class="tag" style="--c:${colors[i]}">${s}</span>`
+function go(i,t=i===4?4:0){if(i===11)i=14;if(i===5&&t===3){i=13;t=0}if(i===4&&[2,3].includes(t))t=1;if(i===3&&t!==tab)recordFilter=recordQuery='';if(i!==1)filter=tagFilter=toneFilter=quickFilter=assigneeFilter='';detail.close();page=i;tab=t;render();window.scrollTo(0,0)}
+
+names.push('Inbox','My Day','Projects','Knowledge Graph','Analytics','Data Management','Settings')
+thai.push('Capture ideas before sorting them','Today’s tasks and follow-ups','Search and switch between local projects','Explore task relationships','Progress and workload','Manage local data','Appearance, sidebar and project preferences')
+paths.push('M3 13l4-9h10l4 9v7H3z M3 13h5l2 3h4l2-3h5','M4 5h16v16H4z M8 3v5 M16 3v5 M4 10h16 M8 15h3','M2 6h8l2 3h10v11H2z','M10 3h4v4h-4z M3 17h5v4H3z M16 17h5v4h-5z M12 7v5H5v5 M12 12h7v5','M4 20V11h3v9z M10 20V6h3v14z M16 20V3h3v17z','M3 6a9 3 0 1 0 18 0a9 3 0 1 0-18 0v12a9 3 0 0 0 18 0V6 M3 12a9 3 0 0 0 18 0','M3 6h5m4 0h9M3 18h10m4 0h4M8 4h4v4H8zM13 16h4v4h-4z','M17 10a7 7 0 1 0-14 0 7 7 0 1 0 14 0 M15 15l6 6')
+names[8]='All projects'
+names.push('Weekly Review','Files & Drive')
+thai.push('Review this week and plan the next','Project files and backups')
+paths.push('M4 5h16v16H4z M8 3v5 M16 3v5 M4 10h16 M8 15l3 3 5-5','M3 7V5h6l2 2h10v12H3z M3 12h18')
+const sections=[['Workspace',0,6,7,13],['Projects',8],['Work Management',1,2,3],['Second Brain',4,9],['Personal Development',5,10],['System',14,12]]
+const seed=['Request the latest model from MEP','Review the weekly design checklist']
+let inbox=seed.slice()
+const escapeText=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+function render(){
+nav.innerHTML='<strong class="workdeskBrand"><img src="app/workdesk-logo.svg" alt=""> Workdesk <span>v0.28</span></strong><button class="search" onclick="searchAll()">'+icon(13)+' Search anything <kbd>Ctrl K</kbd></button>'+sidebarItems()+'<footer class="wdCredit"><a href="mailto:teerapatch@outlook.com">teerapatch@outlook.com</a><span>For study and personal use</span></footer>'
+document.getElementById('projectPicker').textContent=(isDemo()?'Demo · ':'')+project.code+' ▾';document.body.classList.toggle('compact',!!project.compact);document.title=project.name+' · Workdesk';let group=sections.find(s=>s.includes(page))[0]
+document.querySelector('header b').textContent=group+'　 /　 '+names[page]
+const combined=allProjects&&hasScope()
+view.innerHTML=scopePicker()+(combined?portfolioView():page?`<div class="flex title"><div>${page<=5?'<small>'+esc(project.code)+'　 /　 Module 0'+page+'</small>':''}<h1>${names[page]}</h1><p>${thai[page]}</p></div><button onclick="go(0)">← Command Center</button></div>`+(page<=5?moduleView():extra()):overview())
+document.getElementById('projectPicker').hidden=!!workspaceKey&&hasScope()
+if(innerWidth<=1050)nav.querySelector('.active').scrollIntoView({inline:'nearest',block:'nearest'})
+}
+function searchAll(){detail.className="";
+detail.innerHTML='<div class="flex"><b>Search anything</b><button onclick="detail.close()">Close ×</button></div><br><input id="query" placeholder="Search menus, tasks, notes or IDs..." oninput="resultsFor(this.value)"><div id="results"></div>'
+resultsFor('');detail.showModal();document.getElementById('query').focus()
+}
+function resultsFor(q){
+let items=names.map((n,i)=>[n+' · '+thai[i],'go('+i+')'])
+cards.forEach((c,i)=>!c.archived&&items.push([code(i)+' · '+c.title,'task('+i+')',searchText(c)]))
+coordItems().forEach(r=>items.push([r.id+" · "+r.title,"openCoord('"+r.id+"')",r.summary+" "+r.owner+" "+sourceNames(r)]))
+notes().forEach(n=>items.push([n.id+" · "+n.title,"showNote('"+n.id+"')",noteSearch(n)]))
+growthItems().forEach(g=>items.push([groups[5][g.t]+' · '+g.name,`openGrowth('${g.id}')`,g.id]))
+items.push(['Library','go(4,1)'],['Contacts','go(5,2)'])
+contacts().forEach(c=>items.push([c.name+' · '+c.type,`openContact('${c.id}')`,c.email]))
+inbox.forEach(n=>items.push(['Inbox · '+n,'go(6)']))
+items.push([project.code+' · '+project.name,'go(8)'])
+groups.forEach((a,i)=>a.forEach((n,j)=>n&&!(i===4&&[1,2].includes(j))&&i!==5&&items.push([[n,...(project.legacy?records[i]?.[j]?.slice(0,2)||[]:[])].join(' · '),'go('+i+','+j+')',project.legacy?records[i]?.[j]?.[2]||'':''])))
+document.getElementById('results').innerHTML=items.filter(([n,,d])=>(n+' '+d).toLowerCase().includes(q.trim().toLowerCase())).map(([n,f])=>`<button class="row" onclick="detail.close();${f}">${escapeText(n)}</button>`).join('')||'No results'
+}
+document.addEventListener('keydown',e=>{if(detail.open)return; if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();detail.close();searchAll()}})
+
+
+
+
+
+
+
+function extra(){
+switch(page){
+case 6:return `<form class="box flex" onsubmit="event.preventDefault();if(this.note.value.trim()){addCapture(this.note.value.trim())}"><input name="note" maxlength="180" required placeholder="Capture a thought..."><button class="primary">Add to Inbox</button></form><div class="box">${inbox.map((n,j)=>`<div class="row captureRow"><div style="overflow-wrap:anywhere">${captureText(n,details.inboxMeta?.[j])}</div><button onclick="task(-1,0,${j})">Task</button><button onclick="convertCapture(${j},true)">Issue</button><button onclick="convertCapture(${j},false)">Note</button>${details.inboxMeta?.[j]?.done?`<button onclick="reopenCapture(${j})">Reopen</button>`: ""}<button onclick="removeCapture(${j})">Remove</button></div>`).join('')||'Inbox empty'}</div><p>Choose Task, Issue or Note. After saving, choose what to do with the original message.</p>`
+case 13:return weeklyReview()
+case 7:return daily()
+case 8:return projectPage()
+case 9:return graph()
+case 10:return analyticsPage()
+case 11:return dataPage()
+case 12:return settingsPage()
+case 14:return drivePage()
+}}
+const groups=[[],['Kanban','List','Archive'],['Gantt','Daily plan','Time log','Calendar'],['Issues','Meetings','Decisions','Documents','Checklist','RFI'],['Lessons learned','Library','Library','','Notes'],['Goals','Learning','Contacts','Weekly review','Habits']]
+const records={
+3:[
+['I-12','Door clearance D-12','Awaiting review · The door swing intersects the service area. Recheck after updating BIM','M-07|3,1','T-02|task','D-03|3,2','K-04|4,0'],
+['M-07','Coordination meeting BIM · 15 Dec','Architecture and MEP identified a clash at D-12 and opened I-12 for the architecture team to resolve','I-12|3,0','T-02|task','Team MEP|5,2'],
+['D-03','Test a revised door position','Check service access in the model before revising drawings. Awaiting confirmation from MEP','RFI-08|3,5','Drawing A-101|3,3'],
+['A-101','Floor Plan · Rev.03','Draft · Due 18 Dec after model review','T-03|drawing','Due|2,0'],
+['CL-02','Review drawings','✓ Check door number　□ Verify the latest door swing　□ Compare drawing A-101 with the model','Review guide|4,1','I-12|3,0'],
+['RFI-08','Request service clearance limits','Follow up with MEP about access near D-12','Contact|5,2','I-12|3,0']],
+4:[
+['K-04','Door clearance · Lessons from I-12','Review door swing and service zones together. Capture before and after views.','I-12|3,0','Checklist|3,4','G-01|5,0'],
+['W-01','BIM Coordination / Doors','Open the federated model and compare access zones with the latest floor plan.','K-04|4,0','Library|4,1'],
+['REF-02','Reference register','Drawing A-101 Rev.03 and the response from MEP pending in RFI-08','A-101|3,3','RFI-08|3,5'],
+null],
+5:[
+['G-01','Practice model reviews in BIM','Reviewed 1 of 2 topics · This week use D-12 to practice clearance review','Open learning plan|5,1','K-04|4,0'],
+['L-01','Weekly learning plan','✓ Review lesson K-04　□ Test the revised model','K-04|4,0','T-02|task'],
+['CRM','Team MEP · Systems coordinator','Follow up on access by 18 Dec See meeting M-07','RFI-08|3,5','M-07|3,1'],
+['W51','Weekly review','Review outstanding work and update the Checklist for next time','All tasks|1,1','Checklist|3,4'],
+['H-01','End of day review','Mon ✓　Tue ✓　Wed ✓　Thu □　Fri □','Daily plan|2,1']]}
+
+function moduleView(){
+let top='<div class="tabs">'+(page===2?[0,3,1,2]:page===4?[4,0,1]:page===5?[0,1,4,2]:groups[page].map((_,j)=>j)).map(j=>`<button class="${tab===j?'active':''}" onclick="go(${page},${j})">${groups[page][j]}</button>`).join('')+'</div>'
+if(page===3){top=coordNav();if(tab===1)return top+meetingPage();if([0,2,5].includes(tab))return coordinationHome(top);if(tab===3)return documentsPage(top)}
+if(page===3)return top+simpleRecord()
+if(page===4&&tab===0&&!project.legacy)return top+projectLesson()
+if(page===4&&tab===1)return top+libraryPage()
+if(page===5&&[0,1,4].includes(tab))return top+growthPage(tab)
+if(page===4&&tab===4)return top+noteHome()
+if(page===5&&tab===2)return top+contactsPage()
+if(page===5&&tab===3)return top+weeklyReview()
+if(page===1)return top+board()
+if(page===2)return top+schedule()
+
+
+
+let [id,title,desc,...links]=records[page][tab]
+return top+(page===3?coordinationFields(id):"")+connections(id)+`<div class="box">${badge(id,page)}<h2>${title}</h2>${recordPanel(id,desc)}${page===5&&tab===3?'<b>Completed '+done()+' / '+total()+' tasks</b>':''}<h2>Related records</h2>${links.map(x=>{let [n,v]=x.split('|');if(v==='task'||v==='drawing')return '';let [i,t]=v.split(',');return `<button class="row" onclick="go(${v})">${badge(names[i],i)}<div>${n}</div>${groups[i][t]} →</button>`}).join('')}</div>`
+}
+</script><link rel="stylesheet" href="app/dashboard.css"><link rel="stylesheet" href="app/drive.css"><script src="app/project.js"></script><link rel="stylesheet" href="app/preferences.css"><script src="app/preferences.js"></script><script src="app/cards.js"></script><script src="app/reschedule.js"></script><script src="app/workspace.js"></script><script src="vendor/dist/exceljs.min.js"></script><script src="app/coord.js"></script><script src="app/meetings.js"></script><script src="app/notes.js"></script><script src="app/weekly.js"></script><script src="app/growth.js"></script><script src="app/contacts.js"></script><link rel="stylesheet" href="app/attachments.css"><script src="app/attachments.js"></script><script src="app/drive.js"></script><link rel="stylesheet" href="app/portfolio.css"><script src="app/portfolio.js"></script><script src="app/workviews.js"></script><script src="app/calendar.js"></script><link rel="stylesheet" href="app/theme.css"></html>
+

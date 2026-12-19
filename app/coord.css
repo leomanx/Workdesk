@@ -1,0 +1,60 @@
+.coordLayout{display:grid;grid-template-columns:minmax(245px,30%) 1fr;gap:16px;align-items:start}
+.coordLayout select,.coordModal select{width:100%;margin:8px 0}
+.recordPick{display:block;width:100%;text-align:left;margin:10px 0;overflow-wrap:anywhere}
+.recordPick.chosen{background:#edf4ff;border-color:#7fabed}
+.recordPick b{display:block;margin:8px 0}
+.coHead h2,#coordPanel h2{margin:10px 0}
+.coFacts,.coFields{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.coFacts>div,.coPrivate{padding:12px;background:#f2f6fb;border-radius:9px;margin:10px 0}
+.coFacts small{display:block}
+.coPrivate{background:#fff6e3}
+#coordPanel h3,.coordModal h3{font-size:16px;margin:16px 0 7px}
+#coordPanel,.coordModal,.coordReview{overflow-wrap:anywhere}
+#coordPanel .flex{flex-wrap:wrap;margin:8px 0}
+#coordPanel .copy,#reviewContent section div{white-space:pre-wrap}
+.coordModal{width:min(680px,94vw);max-height:92vh}
+.coFields{grid-template-columns:1fr 1fr}
+.coordModal label{display:block;margin:8px 0;font-weight:600;min-width:0}
+.coordModal input,.coordModal select,.coordModal textarea{display:block;margin-top:5px;font-weight:400}
+.coordModal input[type=checkbox]{display:inline;width:auto;margin-right:8px}
+.coordModal .choices{padding:0 12px}
+.coordModal .primary{margin-top:12px}
+.coordModal fieldset{border:0;padding:0;min-width:0}
+.coordReview{width:min(910px,95vw);max-height:92vh}
+.coordReview .tools{margin:15px 0}
+#reviewContent section{padding:15px;border:1px solid #dbe4f2;border-radius:10px;margin:12px 0;break-inside:avoid}
+#reviewContent p{font-size:13px;margin:6px 0}
+@media(max-width:900px){.coordLayout,.coFields,.coFacts{display:block}#coordList{max-height:220px;overflow:auto}}
+@media print{
+ @page{size:A4;margin:14mm}
+ body:has(.coordReview[open]){background:white}
+ body:has(.coordReview[open])>*:not(.coordReview),.coordReview>*:not(#reviewContent){display:none!important}
+ .coordReview[open]{position:static;display:block;width:100%;max-width:none;max-height:none;height:auto;overflow:visible;margin:0;padding:0;font-size:10pt}
+ .coordReview::backdrop{background:white}
+}
+@media print{body:has(#reviewContent) main,body:has(#reviewContent) aside{display:none!important}}
+#printReview{display:none}
+@media print{
+ body:has(#printReview)>*:not(#printReview),body:has(#printReview) .coordReview[open]{display:none!important}
+ body:has(.coordReview[open])>#printReview{display:block!important;font-size:10pt}
+ .coordReview::backdrop{display:none}
+}
+.coNav a{margin-left:auto;align-self:center;font-size:13px;color:#215ab5}
+.coNav{gap:5px}.coNav button{padding:8px 14px}
+.meetingBar,.meetingBody .flex,.coHead{flex-wrap:wrap;margin:10px 0}
+.meetingBar select{max-width:100%;font-weight:600}
+.meetingBody h2{margin:4px 0}
+.agendaBlock{border-top:1px solid #dce4f0;margin-top:18px;padding-top:6px}
+.agendaBlock h3 small{color:#2864da;background:#edf4ff;padding:5px 8px;border-radius:6px}
+.agendaLine{display:grid;grid-template-columns:minmax(0,1fr) 105px auto;gap:14px;align-items:center;border-top:1px solid #edf1f6;padding:5px 0}
+.agendaLine>button{text-align:left;border:0;padding:8px;border-radius:6px;overflow-wrap:anywhere}
+.agendaLine>button:hover{background:#f1f6ff}.agendaLine b{display:block;margin:3px 0}.agendaLine p{font-size:13px}
+.agendaLine .tools button,.agendaBlock .tools button{font-size:13px;padding:7px 11px}
+.meetingBody details,#coordPanel details{border-top:1px solid #e2e8f2;margin:15px 0;padding-top:10px}
+.meetingBody summary,#coordPanel summary,summary.box,details.box summary{cursor:pointer;font-weight:600}
+.trail{max-height:330px;overflow:auto}
+.trail>div{border-left:3px solid #6496ed;padding:9px 14px;background:#f6f9ff;margin-bottom:7px;font-size:13px}
+.trail p{white-space:pre-wrap;color:#24344d;margin:5px 0}
+@media(max-width:800px){.agendaLine{grid-template-columns:1fr auto}.agendaLine>button{grid-column:1/-1}}
+.teamNote{white-space:pre-wrap;background:#eef5ff;border-left:3px solid #4979d4;color:#223754;padding:12px;margin:12px 0;overflow-wrap:anywhere}
+.coOptional{padding:10px 0}.coOptional summary{cursor:pointer;color:#365587}

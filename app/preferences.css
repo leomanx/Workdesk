@@ -1,0 +1,134 @@
+#nav{overflow:auto;gap:3px}
+#nav button[data-group]{padding:7px 8px;gap:8px;flex-shrink:0;min-width:0;align-items:center}
+#nav small{margin:12px 8px 4px}
+#nav svg,.projectDot{flex:none;width:19px;text-align:center}
+.projectDot{color:#80baff}
+.menuName{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.menuGrip{touch-action:none;user-select:none;cursor:grab;color:#91a8ca;opacity:.48;font-size:18px;line-height:1;padding:3px 4px;margin-left:auto}
+#nav button:hover .menuGrip,.menuGrip:active{opacity:1}
+#nav button.dropHere{background:#275591;outline:1px dashed #90c8ff}
+.appearanceFields{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px;margin-block:14px}
+.appearanceFields select{display:block;width:100%;margin-top:5px}
+.settingsForm input[type=checkbox]{accent-color:#2563eb}
+.smallCards .lane .ticket{padding:7px 9px;gap:4px;margin-bottom:5px}
+.smallCards .ticket footer{margin-top:4px;padding-top:4px}
+.smallCards .ticket p{margin:3px 0}
+body :is(input,textarea,button,select,dialog){font-family:inherit}
+.row[hidden]{display:none}
+@media(max-width:1050px){#nav button[data-group]{min-width:max-content}.menuName{max-width:180px}}
+@media screen{
+body.darkUI{color-scheme:dark;background:#121418;color:#eceff4}
+.darkUI :is(header,.box,.card,dialog,.calCell,.dayStrip,.editor footer,.batchDialog .shiftBtns,.gLabels strong,.gDay,.gDay small,.gDay b,.calWeekday){background-color:#1b1e24;color:#eef2f7;border-color:#2f3540}
+.darkUI :is(main,dialog) :is(input,select,textarea){background-color:#242831;color:#f3f6fa;border-color:#3e4554}
+.darkUI select option{background-color:#1b1f27;color:#f3f6fb}
+.darkUI .ownerPill{background:#1b3159!important;color:#dbeafe!important;border-color:#3e69b8!important}
+.darkUI :is(main,dialog) :is(input,select,textarea)::placeholder{color:#8b95a7}
+.darkUI :is(main,dialog) button:not(.primary,.active,.ticket,.row,.calTask,.gBar,.gTask,.tag,.danger,.wireGrip,.grip,.rowGrip,.workCard,.workGRow,.thumbBtn){background-color:#262a33;color:#e6ecf5;border-color:#3d4452}
+.darkUI :is(main,dialog) button:not(.primary,.active,.ticket,.row,.calTask,.gBar,.gTask,.tag,.danger,.wireGrip,.grip,.rowGrip,.workCard,.workGRow,.thumbBtn):hover:not(:disabled){background-color:#323846;color:#ffffff;border-color:#5b8def}
+
+/* Tabs, mode switches & filter chips — clear inactive vs high-contrast active */
+.darkUI :is(.tabs,.coNav) button:not(.active){background-color:#22262f;color:#cbd5e1;border-color:#383f4d}
+.darkUI :is(.tabs,.coNav) button:not(.active):hover{background-color:#2f3543;color:#ffffff;border-color:#5b8def}
+.darkUI :is(.tabs button.active,.coNav button.active,main button.active,dialog button.active,.filterChip.active,.calModes button[aria-pressed="true"],.ganttBox button[aria-pressed="true"],#pendingOnly[aria-pressed="true"],.dayStrip button.currentDay){background:#2563eb!important;color:#ffffff!important;border-color:#528bff!important;font-weight:600;box-shadow:0 2px 10px #1d4ed844}
+.darkUI :is(.tabs button.active,.coNav button.active,main button.active,.filterChip.active,.primary,.dayStrip button.currentDay) :is(small,span,b){color:#ffffff!important}
+.darkUI .primary{background:#2563eb!important;color:#ffffff!important;border-color:#3b82f6!important}
+.darkUI .primary:hover:not(:disabled){background:#3b82f6!important}
+.darkUI .danger{background:#3b1a21!important;color:#fecdd3!important;border-color:#883242!important}
+.darkUI .danger:hover:not(:disabled){background:#52212b!important;color:#ffffff!important;border-color:#be4b60!important}
+
+/* Rows, tickets & selected list cards (Issues, RFIs, Decisions, Notes, Contacts) */
+.darkUI :is(.row,.ticket){color:#eef2f7;background:#1b1e24;border-color:#2f3540}
+.darkUI :is(.row:hover,.ticket:hover){background-color:#282d38;color:#ffffff}
+.darkUI button.recordPick{background-color:#22262f!important;color:#e6ecf5!important;border-color:#363c49!important}
+.darkUI button.recordPick:hover{background-color:#2c323f!important;border-color:#5282e0!important}
+.darkUI button.recordPick.chosen{background-color:#1c3259!important;color:#ffffff!important;border-color:#4f86f7!important;box-shadow:inset 3px 0 #60a5fa}
+.darkUI button.recordPick.chosen :is(b,small,p){color:#eaf2ff!important}
+
+/* Recessed panels & containers */
+.darkUI :is(.lane,.mini,.calModes,.stepPanel,.batchBody section:first-child,.editor .drop,.edge,.coFacts>div){background-color:#14171c;color:#dce3ee;border-color:#2d333f}
+.darkUI .editor .drop{color:#8ab4f8;border-color:#43639c;background:#162033}
+.darkUI .choice:hover{background:#283040;color:#ffffff}
+.darkUI .choices{border-color:#343a46;background:#161920}
+
+/* Typography & links */
+.darkUI :is(h1,h2,h3,h4,label,summary,.title b,header b){color:#f3f6fb}
+.darkUI :is(p,small,.muted,.ticket footer,.row p,.box label,.ticket p){color:#b4becf}
+.darkUI a,.darkUI .quickGrid button,.darkUI .parentGoal,.darkUI .coNav a,.darkUI .calKey a{color:#7cb3ff}
+.darkUI :is(.track,.weekLayout .track){background:#323844}
+
+/* Semantic badges & flags */
+.darkUI :is(main,dialog) .tag{background:color-mix(in srgb,var(--c,#4b83eb) 26%,#1c2029)!important;color:color-mix(in srgb,var(--c,#4b83eb) 28%,#ffffff)!important;border:1px solid color-mix(in srgb,var(--c,#4b83eb) 45%,transparent)}
+.darkUI .readyFlag{background:#12382f!important;color:#86efac!important;border:1px solid #226654}
+.darkUI .waitFlag{background:#3d2a12!important;color:#fde68a!important;border:1px solid #78531e}
+.darkUI .lateFlag{background:#4c1d24!important;color:#fecdd3!important;border:1px solid #8c3240}
+.darkUI .slipFlag{background:#452f11!important;color:#fde68a!important;border:1px solid #80581d}
+.darkUI .lateText{color:#ff8a93!important}
+.darkUI .thumbItem{background:#22262f;border-color:#383e4c}
+
+/* Command Center & Analytics pulse cards */
+.darkUI .pulse button,.darkUI .pulse .box{background:#1e222a!important;border-color:#343a47!important}
+.darkUI .pulse button:hover{background:#272c37!important;border-color:color-mix(in srgb,var(--tone,#4f86f7) 70%,white)!important}
+.darkUI .pulse span{color:#cbd5e1!important}
+.darkUI .pulse b{color:color-mix(in srgb,var(--tone,#60a5fa) 48%,#ffffff)!important}
+.darkUI .hero :is(small,p){color:#e2edff}
+
+/* Coordination, Meetings, History & Private notes */
+.darkUI .teamNote{background:#17253b;border-left-color:#5694f5;color:#e6effc}
+.darkUI .coPrivate{background:#2b2213;border:1px solid #5c4722;color:#f7e6c4}
+.darkUI .coPrivate :is(small,p){color:#f3ddb0}
+.darkUI .trail>div{background:#172030;border-left-color:#5694f5;color:#e5ecf6}
+.darkUI .trail p{color:#eef3fa}
+.darkUI .agendaBlock,.darkUI .agendaLine,.darkUI .meetingBody details,.darkUI #coordPanel details{border-color:#2e3440}
+.darkUI .agendaBlock h3 small{background:#1e3a6e;color:#93c5fd}
+.darkUI .agendaLine>button{background:transparent!important;color:#eef2f7!important}
+.darkUI .agendaLine>button:hover{background:#262d3b!important;color:#ffffff!important}
+.darkUI .coOptional summary{color:#8ab4f8}
+.darkUI #reviewContent section{border-color:#343b48;background:#161920}
+
+/* Gantt, Reschedule & Calendar */
+.darkUI .gScroll,.darkUI .calScroll,.darkUI .shiftList{border-color:#313744}
+.darkUI .gLabels strong,.darkUI .gLabels button,.darkUI .coordRow{border-color:#2d333f}
+.darkUI .gPlot{background:repeating-linear-gradient(90deg,#282d37 0 1px,transparent 1px var(--cell))}
+.darkUI .gRows{background:repeating-linear-gradient(transparent 0 69px,#282d37 69px 70px);box-shadow:0 -1px #2d333f}
+.darkUI .key,.darkUI .calKey,.darkUI .weekCount,.darkUI .calMeta,.darkUI .calDuration,.darkUI .dayHeading span,.darkUI .progressBlock,.darkUI .tinySteps,.darkUI #countSteps{color:#c4cedd}
+.darkUI .dayTotal,.darkUI .loadStack em,.darkUI .calMore,.darkUI .calPlus,.darkUI .shiftRow strong,.darkUI .newstep button{color:#7cb3ff}
+.darkUI .lane .add{background:transparent!important;border:1px dashed #454f62!important;color:#c0cad9!important}
+.darkUI .lane .add:hover{background:#232834!important;color:#ffffff!important;border-color:#60a5fa!important}
+.darkUI .checkRow input[type=text]{background:transparent!important;border-color:transparent!important;color:#eef2f7}
+.darkUI .checkRow input[type=text]:is(:hover,:focus){background:#242831!important;border-color:#5b8def!important;color:#ffffff}
+.darkUI .checkRow :checked+input{color:#8e9cb2}
+.darkUI :is(.checkRow,.edge) button{background:transparent!important;border-color:transparent!important;color:#c0cad9!important}
+.darkUI :is(.checkRow,.edge) button:hover{color:#ffffff!important;background:#2d3340!important}
+.darkUI :is(.rowGrip,.wireGrip){background:#1e345c;color:#93c5fd;border-color:#4b79d2}
+.darkUI #columnGrip:after{background:#2a3242;color:#93c5fd}
+.darkUI .multiPicked,.darkUI .gLabels button.multiPicked{background:#1e355e!important;outline:2px solid #60a5fa}
+.darkUI button.coordRow:hover{background:#272d3a!important}
+.darkUI .loadStack span{background:#252a34!important;color:color-mix(in srgb,var(--ink,#60a5fa) 35%,white)!important}
+.darkUI .gDay.weekend,.darkUI .gDay.weekend>*,.darkUI .calCell:nth-child(7n),.darkUI .calCell:nth-child(7n-1){background-color:#16181e}
+.darkUI .calCell.outside{background-color:#121419;color:#848fa3}
+.darkUI .calCell.outside .calNum{color:#848fa3!important}
+.darkUI .gDay.now,.darkUI .gDay.now>*{background-color:#1b2e52!important;color:#e0edff!important}
+.darkUI .calCell.todayCell{box-shadow:inset 0 0 0 2px #4f86f7}
+.darkUI .calCell.picked{background-color:#1c2b47!important}
+.darkUI .calCell.picked .calNum{background:#2563eb!important;color:#ffffff!important}
+.darkUI .calNum,.darkUI .calPlus,.darkUI .calMore{background:transparent!important;border-color:transparent!important}
+.darkUI .gRows .dependency[stroke="#375b98"]{stroke:#7aa7f7}
+.darkUI #normal path{fill:#7aa7f7}
+.darkUI .shiftHead{background:#15181f;color:#cbd5e1}
+.darkUI .shiftRow{border-color:#2b303c}
+.darkUI .batchTotal{background:#13332b;color:#86efac}
+.darkUI .batchDialog #customList,.darkUI .editor input:read-only[type=date]{background:#161920;border-color:#343a46;color:#cbd5e1}
+.darkUI .batchBody label:has(:checked){color:#7cb3ff}
+.darkUI .batchBody hr,.darkUI .libItem,.darkUI .reviewGroup{border-color:#2f3542}
+
+/* Productivity: Habits & Focus */
+.darkUI .dailyDots button[aria-pressed="true"]{background:#143d33!important;color:#6ee7b7!important;border-color:#277561!important}
+.darkUI .dailyDots button:disabled{background:#0d9488!important;color:#ffffff!important;border-color:#14b8a6!important;opacity:1}
+.darkUI .focusedTask button[aria-pressed="true"]{background:#453110!important;color:#fde68a!important;border-color:#8a621c!important}
+}
+.workdeskBrand{display:flex;align-items:center;gap:10px;padding:2px 2px 6px;font-size:19px;font-weight:700;letter-spacing:-.4px;color:#f8fafc}.workdeskBrand img{display:block;width:32px;height:32px;flex:none;border-radius:9px;box-shadow:0 4px 12px #1d4ed848,0 0 0 1px #ffffff24}.workdeskBrand span{margin-left:auto;font:600 10.5px/1 Consolas,monospace;letter-spacing:.4px;color:#93c5fd;background:#1e3a7088;border:1px solid #3b6bc966;padding:3px 6px;border-radius:6px}
+
+#nav .wdCredit{margin-top:auto;padding:14px 8px 3px;line-height:1.6;text-align:left;font-size:12px;color:#b6bdc9}
+#nav .wdCredit a{display:block;font-size:13px;color:#e4e9f4;text-decoration:none}
+#nav .wdCredit a:hover{text-decoration:underline}
+@media(max-width:1050px){#nav .wdCredit{display:block;white-space:nowrap;border:0;padding:0 10px;margin:auto 0}}

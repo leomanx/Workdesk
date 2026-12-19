@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+ <defs>
+  <linearGradient id="wd-bg" x1="8" y1="4" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+   <stop offset="0%" stop-color="#2563eb"/>
+   <stop offset="55%" stop-color="#1d4ed8"/>
+   <stop offset="100%" stop-color="#0f295c"/>
+  </linearGradient>
+  <radialGradient id="wd-glow" cx="0.82" cy="0.14" r="0.72">
+   <stop offset="0%" stop-color="#5eead4" stop-opacity="0.48"/>
+   <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.14"/>
+   <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="wd-wing" x1="30" y1="18" x2="50" y2="48" gradientUnits="userSpaceOnUse">
+   <stop offset="0%" stop-color="#93c5fd"/>
+   <stop offset="45%" stop-color="#7dd3fc"/>
+   <stop offset="100%" stop-color="#38bdf8"/>
+  </linearGradient>
+  <linearGradient id="wd-front" x1="16" y1="18" x2="36" y2="48" gradientUnits="userSpaceOnUse">
+   <stop offset="0%" stop-color="#ffffff"/>
+   <stop offset="100%" stop-color="#e0edff"/>
+  </linearGradient>
+  <filter id="wd-lift" x="-15%" y="-15%" width="140%" height="140%">
+   <feDropShadow dx="1.2" dy="1.4" stdDeviation="1.6" flood-color="#0c1f4a" flood-opacity="0.38"/>
+  </filter>
+  <clipPath id="wd-clip">
+   <rect width="64" height="64" rx="15"/>
+  </clipPath>
+ </defs>
+ <g clip-path="url(#wd-clip)">
+  <rect width="64" height="64" rx="15" fill="url(#wd-bg)"/>
+  <rect width="64" height="64" rx="15" fill="url(#wd-glow)"/>
+  <path d="M12 46.5H52M32 10V54" stroke="#ffffff" stroke-opacity="0.065" stroke-width="1"/>
+  <!-- Back plane: right chevron of W -->
+  <path d="M27.6 18.5H32.2C33.6 18.5 34.8 19.4 35.2 20.7L40.3 37.3L45.1 20.7C45.5 19.4 46.7 18.5 48.1 18.5H50.3C52.3 18.5 53.7 20.5 53.1 22.4L45.9 44.5C45.5 45.8 44.3 46.7 42.9 46.7H38.2C36.8 46.7 35.6 45.8 35.2 44.5L26.8 20.6C26.4 19.5 26.8 18.5 27.6 18.5Z" fill="url(#wd-wing)"/>
+  <!-- Front plane: left chevron of W overlapping cleanly with subtle lift -->
+  <g filter="url(#wd-lift)">
+   <path d="M10.9 22.4L18.1 44.5C18.5 45.8 19.7 46.7 21.1 46.7H25.8C27.2 46.7 28.4 45.8 28.8 44.5L36.1 22.3C36.7 20.4 35.3 18.5 33.3 18.5H30.9C29.5 18.5 28.3 19.4 27.9 20.7L23.7 37.3L18.9 20.7C18.5 19.4 17.3 18.5 15.9 18.5H13.7C11.7 18.5 10.3 20.5 10.9 22.4Z" fill="url(#wd-front)"/>
+  </g>
+ </g>
+ <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+</svg>
